@@ -1,0 +1,24 @@
+.carta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+    min-height:400px;
+    background:#fafafa;
+    justify-content: center;   
+    align-items: center;      
+    min-width: 900px;         
+    margin: 0 auto;
+}
+
+.plato{
+
+    width:250px;
+    height:180px;
+
+    border:1px solid #ccc;
+
+    padding:20px;
+
+    background:white;
+}
